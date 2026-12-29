@@ -1,0 +1,344 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\hypersetup{pdfauthor={Yuanhongde Wang},pdftitle={Disjoint partitions do not detect a triangle obstruction to volume}}
+\setlength{\textwidth}{6.25in}
+\setlength{\oddsidemargin}{.125in}
+\setlength{\textheight}{8.95in}
+\setlength{\topmargin}{-.6in}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\V}{\mathcal V}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\D}{\partial}
+\title{Disjoint partitions do not detect\\a triangle obstruction to volume}
+\author{Yuanhongde Wang}
+\date{Research preprint}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give another proof of the known affirmative answers to all four parts
+of Br\"and\'en and Huh's Question 4.9. Our integer Lorentzian sextic
+satisfies the correlation inequality for every partition of six labelled
+nonnegative directions, even coefficientwise. A cover by three overlapping
+blocks nevertheless excludes it from the closure of the union of projective
+volume polynomials over all algebraically closed fields. A contraction
+argument reduces the partition check to two-block comparisons and ten
+ordered triples of pure derivatives. The separation persists on an open
+set. Independent products give unbounded violation ratios.
+\end{abstract}
+
+\section{The question and the two tests}
+
+For an algebraically closed field $K$, let $\V_n^d(K)$ consist of
+$(\sum_i y_i L_i)^d$, evaluated by intersection on a $d$-dimensional
+projective variety over $K$, for $n$ nef $\mathbb Q$-divisors $L_i$.
+Let $\V_n^d$ be the union over all such fields. Take closures in real
+coefficient space. For arbitrary fixed $K$, Question 4.9 of
+\cite[\S4.2, pp.~873--874]{BH} asks whether there is a Lorentzian form
+outside (1) $\overline{\V_n^d}$ and (2) $\overline{\V_n^d(K)}$,
+and a rational Lorentzian form outside (3) $\V_n^d$ and
+(4) $\V_n^d(K)$. The quantifier on $(n,d)$ is existential: the
+discussion following the question gives equality for rational binary forms.
+
+The authors' revised manuscript \cite[footnote 15]{update} answers the
+question with a cubic. A quartic in \cite[Example 5.4]{H} evades the
+cubic's test but fails another disjoint partition. We ask what happens
+if \emph{every} labelled partition passes.
+
+Give the labels $E=[d]$ directions $u_i\in\R_{\ge0}^n$, not necessarily
+distinct. Write $D_S=\prod_{i\in S}\D_{u_i}$ and $D_\varnothing=1$
+as an operator. For a list of subsets $I_1,\ldots,I_m$ in which each
+label occurs exactly $r\ge1$ times, every $f\in\overline{\V_n^d}$
+satisfies, for $y\ge0$,
+\begin{equation}\label{cover}
+ (D_E f)^r f(y)^{m-r}\ \le\ \prod_{j=1}^m (D_{I_j}f)(y).
+\end{equation}
+
+\newpage
+\paragraph{The geometric input.}
+For an actual volume form divide by $d!$, which scales both sides
+of \eqref{cover} equally. With $\alpha=\sum y_iL_i$ and
+$\beta_j=\sum_i (u_j)_i L_i$, the rescaled form $g$ satisfies
+\[
+ D_S g(y)=\frac{\deg(\alpha^{d-|S|}\prod_{j\in S}\beta_j)}
+ {(d-|S|)!}.
+\]
+This follows by differentiating the symmetric intersection product,
+one factor at a time. Apply Huh, Micha\l ek, Wang and Xiao
+\cite[Theorem 1.2, pp.~4--5]{H} to the \emph{set} $E$, not the
+multiset of distinct direction types. The theorem's binomial factors
+are all one: two labels remain separate even if their nef divisors agree.
+The divided powers of $\alpha$ supply precisely the denominators above.
+One may start with rational data and clear denominators by homogeneity:
+each $\beta_i$ occurs $r$ times on each side and $\alpha$ occurs
+$d(m-r)$ times. Continuity gives real nonnegative data. For each fixed
+test the condition on the coefficients is closed and independent of
+the field, hence contains the closure of the union, not just each
+individual closure.
+
+Write $g\succeq h$ when $g-h$ has nonnegative ordinary coefficients
+in $y$. A labelled partition is the case $r=1$ with nonempty blocks.
+\begin{theorem}\label{main}
+An open set of quaternary sextics containing the integer form below
+consists of Lorentzian forms satisfying
+\[
+ \prod_{I\in\pi} D_I f\succeq f^{|\pi|-1}D_E f
+\]
+for every labelled partition and all nonnegative directions,
+but violating \eqref{cover} for $m=3,r=2$. The integer form
+answers all four questions simultaneously for every $K$.
+\end{theorem}
+
+\paragraph{The form.}
+Use the variables $x,a,b,c$. Put
+$f=\sum_{i+j+k\le6}c_{ijk}x^{6-i-j-k}a^i b^j c^k$.
+Sort the three subscripts in decreasing order to read this table:
+\[
+\begin{array}{cr|cr|cr}
+ijk&c_{ijk}&ijk&c_{ijk}&ijk&c_{ijk}\\\hline
+000&1228&220&1144390&400&3725\\
+100&18750&221&19934548&410&32691\\
+110&294154&222&35461607&411&126812\\
+111&4479343&300&21113&420&17956\\
+200&46585&310&243795&500&303\\
+210&640612&311&2143831&510&1374\\
+211&10285805&320&318053&600&9\\
+&&321&2038074&330&32224
+\end{array}
+\]
+Only three orbits enter the obstruction. The others are retained
+to control the signatures and the partition tests.
+
+\newpage
+\section{Exclusion and Lorentzianity}
+
+Group six labels into pairs $A,B,C$ directed respectively along
+$a,b,c$. Use the three blocks $A\cup B,A\cup C,B\cup C$. This
+two-cover cannot be split into two partitions: if their selection
+indicators are $i,j,k$, a constant coverage would require
+$i+j=i+k=j+k$, forcing all indicators equal.
+At $(1,0,0,0)$ the two sides of \eqref{cover} are $(8c_{222})^2c_{000}$
+and $(4c_{220})(4c_{202})(4c_{022})$. Their difference divided by 64 is
+\[
+ \Delta=c_{222}^2 c_{000}-c_{220}c_{202}c_{022}
+ =45\,515\,674\,029\,048\,372>0.
+\]
+The factors 8 and 4 come from differentiating three and two squares,
+respectively. Thus $f\notin\overline{\V_4^6}$. This implies all
+four exclusions since $f$ has integer coefficients.
+
+Write $F_\nu$ for the coefficient of exponent $\nu$ in the four
+variables and $\nu!=\prod_i\nu_i!$. For each $|\gamma|=4$ the
+Hessian of $\D^\gamma f$ has entries
+$H_{ij}=(\gamma+e_i+e_j)! F_{\gamma+e_i+e_j}$. In the order
+$x,a,b,c$ write
+\[
+ H=\begin{pmatrix}h&v^\top\\ v&M\end{pmatrix},\qquad
+ G=vv^\top-hM=\begin{pmatrix}A&D&E'\\ D&B&F\\ E'&F&C\end{pmatrix}.
+\]
+For all 35 indices the exact tests in Section~\ref{checks} give
+\[
+ h>0,\quad A>0,\quad p=AB-D^2>0,\quad
+ pr>q^2,\qquad q=AF-DE',\quad r=AC-(E')^2.
+\]
+Indeed, with $z=(u,v_1,w)$ one has
+\[
+ pA z^\top Gz=p(Au+Dv_1+E'w)^2+(pv_1+qw)^2+(pr-q^2)w^2 .
+\]
+Vanishing forces $w=v_1=u=0$ in that order. Now
+$h(t,z)^\top H(t,z)=(ht+v^\top z)^2-z^\top Gz$.
+The change $(t,z)\mapsto(ht+v^\top z,z)$ is invertible, giving
+signature $(1,3)$. All 84 coefficients are positive; the full
+degree-six support is $M$-convex since a surplus unit can be exchanged
+with any deficit coordinate. The characterization following
+\cite[Theorem 2.25]{BH} gives Lorentzianity.
+
+\section{The disjoint tests}
+
+Each direction enters a partition difference linearly, so it suffices
+to check coordinate directions, allowing repetitions. Write
+$f_s=\D^s f$ for $s\in\N^4$, with zero allowed in every coordinate.
+\begin{lemma}\label{merge}
+For $s,t\ne0$ and $n=|s+t|\le6$, we have $f_s f_t\succeq f f_{s+t}$
+if $n=6$, or $s_x+t_x>0$, or $s\cdot t>0$.
+\end{lemma}
+
+\newpage
+\begin{proof}
+Here is a reproducible finite integer proof. Let $P_s(v)$ be the
+coefficient at $v$ in $f_s$, computed as $F_{s+v}(s+v)!/v!$ when
+$|s+v|=6$ and zero otherwise. Write
+$(P*Q)(v)=\sum_{0\le w\le v}P(w)Q(v-w)$. All loops below are over
+nonnegative integer four-tuples; vector bounds are componentwise.
+\begin{verbatim}
+for n = 2,...,6:
+  for |u| = n:
+    for 0 <= s <= u, excluding 0 and u:
+      t = u-s
+      if n < 6 and u_x = 0 and dot(s,t) = 0: continue
+      for |v| = 12-n:
+        record (P_s * P_t)(v) - (P_0 * P_u)(v)
+\end{verbatim}
+The numbers of ordered splits, comparisons and minima are
+\[
+\begin{array}{c|rrrrr}
+ n&2&3&4&5&6\\ \hline
+ \text{splits}&10&62&224&620&1548\\
+ \text{comparisons}&2860&13640&36960&74400&130032\\
+ \text{minimum}&486&4860&29160&116640&291600
+\end{array}
+\]
+Each split accounts for $\binom{15-n}{3}$ coefficients. The loop
+reaches every eligible split exactly once, with $u=s+t$; the
+$257\,892$ positive differences prove the claim.
+\end{proof}
+
+\begin{proof}[Completion of Theorem~\ref{main}]
+Contract any eligible pair of blocks to its sum. By Lemma~\ref{merge}
+each such step extracts a factor $f$, since the remaining factors
+have nonnegative coefficients. Two remaining blocks always merge
+as their orders sum to six. With at least three blocks, if no
+contraction is possible then $x$ is absent and the nonempty supports
+are pairwise disjoint subsets of $\{a,b,c\}$. Hence exactly three
+blocks remain and each uses one coordinate.
+
+For every ordered positive triple $i+j+k=6$ the same convolution
+compares
+\[
+ f_{(0,i,0,0)} f_{(0,0,j,0)} f_{(0,0,0,k)}
+ \succeq f^2 f_{(0,i,j,k)} .
+\]
+The triples are the permutations of $(4,1,1),(3,2,1),(2,2,2)$.
+The minimum difference over all $10\binom{15}{3}=4550$ coefficients
+is $5\,870\,195\,712$. This last step supplies two factors $f$,
+giving $|\pi|-1$ in total, just as when contraction ends at one block.
+
+The pivot conditions, positivity of the coefficients, both finite
+lists of differences and $\Delta>0$ are strict polynomial inequalities.
+They persist on a common open neighbourhood in the full coefficient
+space. No symmetry is needed after perturbation: all ordered triples
+were checked, and $\Delta$ retains the three separate factors.
+\end{proof}
+
+\newpage
+\section{Comparison and consequences}
+\paragraph{What the previous exclusions use.}
+For the cubic in \cite[footnote 15]{update}, take directions
+$y,z,z$ at the $x$-axis. The coefficients of $x^3,x^2y,xz^2,yz^2$
+are respectively $14,6,6,3$. The reverse Khovanskii--Teissier test
+$y\mid zz$ would require $14\cdot3\le6\cdot6$ after cancelling $2!$.
+For the quartic in \cite[Example 5.4]{H}, the reverse inequalities
+hold, but at the first coordinate point the partition
+$1\mid2\mid34$ would require $21/2000\le1/100$.
+
+We use the same geometric necessity theorem as \cite{H}, not a
+new proof of that theorem. What changes is the certificate of
+nonmembership. Both earlier exclusions fail on our example, even
+after nonnegative linear substitution: for $g(y)=f(Ty)$ the chain
+rule sends each direction $u_i$ to $Tu_i$ and substitutes $Ty$ in
+the resulting comparison. Nonnegative $T$ preserves both allowed
+directions and coefficient order. Conversely, examples already
+failing a partition cannot establish that all partition tests
+together miss an overlapping obstruction. This separation and the
+amplification below are additional results, not parts of Question 4.9.
+
+\paragraph{Amplification.}
+Multiply $N\ge1$ copies of the displayed sextic in disjoint variables.
+The product is Lorentzian by \cite[Theorem 2.30 and Corollary 2.32]{BH}.
+For any partition of $6N$ coordinate directions, the full derivative
+vanishes if some factor receives more than six labels. Otherwise
+every factor receives six. Restrict each block to each factor,
+retaining empty blocks, which simply multiply both sides by the local
+form. Each coordinate acts on just one factor, so multiplying the
+local comparisons proves the global one. Multilinearity again
+allows arbitrary nonnegative directions.
+
+Unite corresponding covering blocks across copies and evaluate at
+the $x$-axis point of each copy. The left-to-right ratio is
+\[
+ \left(\frac{c_{222}^2c_{000}}{c_{220}^3}\right)^N>(103/100)^N .
+\]
+One may also multiply by $z^k$ for $k\ge1$ in a fresh variable.
+For block sizes summing to $k$, $\prod_j(k)_{s_j}\ge k!$ for falling
+factorials: choosing successive groups without replacement can only
+decrease the options. Hence this factor passes partitions too.
+Put all new labels in both of the first two covering blocks and
+set $z=1$; each side gains $(k!)^2$.
+
+\paragraph{Limits.}
+At the $x$-axis the difference $f_a f_b-f f_{ab}$, with subscripts
+denoting single differentiations, is $18750^2-1228\cdot294154
+=-9\,658\,612$. Thus arbitrary lower-order contraction is false.
+We assert neither all multiset tests with coalesced labels nor
+minimal degree or priority.
+
+\newpage
+\section{Verification boundary}\label{checks}
+
+\paragraph{Lean.}
+In \texttt{Key.lean}, namespace \texttt{Sextic}, a triple stores
+the powers of $a,b,c$; the $x$ power fills the remaining degree.
+Theorems \texttt{enumerates}, \texttt{support} and \texttt{pivotsOK}
+certify the index range, positivity and all 35 pivot tests by kernel
+reduction and elementary arithmetic. Theorems \texttt{twoPivots},
+\texttt{negativePart}, \texttt{factorization} and
+\texttt{signatureTest} give the quadratic identities, a positive
+direction and strict negativity off zero on the first-row kernel.
+Theorem \texttt{indecomposable} treats the selection indicators.
+
+For real arrays indexed by triples, \texttt{scaling},
+\texttt{arithmetic} and \texttt{closedTest} give the factor 64,
+the exact values and closedness of $\Delta\le0$.
+The theorem \texttt{exclusions} assumes the common geometric
+inequality and proves the four nonmembership statements for any
+such family. The finite coefficient space maps continuously into
+the array space by zero extension. Theorem \texttt{growth} checks
+the numerical power comparison. All thirteen axiom reports use
+only the standard axioms. The geometric input, derivative
+interpretation, inertia conclusion, Lorentzian criterion,
+partition proof, openness and product construction remain on paper.
+
+\paragraph{Independent regression.}
+The standard-library program \texttt{check.py} obtains derivatives by
+repeatedly lowering one exponent and multiplying by its old value.
+It expands leading determinants by minors, checking signs $+,-,+,-$
+for $H$, independently of the pivot identities. It performs the
+integer convolutions of Section 3, checks the two sides of the cover
+and tests the failed lower-order contraction. No floating-point
+tolerances or random samples enter these checks.
+
+\paragraph{Reproduction.}
+Use a trusted package directory, Lean 4.36.0, Python 3.9 or later
+and matching precompiled Mathlib and dependencies. Inspect the
+version and export a nonempty \texttt{LEAN\_PATH} of trusted absolute
+library directories before running \texttt{lean -j1 Key.lean} and
+\texttt{python3 -B check.py}. The source \texttt{sh verify.sh} refuses
+an empty or unset path. The portable distributor's wrapper instead
+prepends the package directory and can invoke \texttt{lake env}
+when the path is empty or unset, possibly fetching dependencies.
+Neither validates the version or path entries. Avoid that fallback
+for offline verification. Build separately with
+\texttt{tectonic --only-cached --untrusted paper/main.tex}.
+
+\begin{thebibliography}{9}\small\raggedright
+\bibitem{BH}
+P. Br\"and\'en and J. Huh,
+\href{https://doi.org/10.4007/annals.2020.192.3.4}{Lorentzian polynomials},
+Annals of Mathematics (2) 192 (2020), 821--891.
+\href{https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf\#page=53}{Question 4.9, pp.~873--874}.
+\bibitem{update}
+P. Br\"and\'en and J. Huh, Lorentzian polynomials,
+\href{https://arxiv.org/pdf/1902.03719v8\#page=47}{arXiv:1902.03719v8}
+(2024), footnote 15, p.~47.
+\bibitem{H}
+J. Huh, M. Micha\l ek, B. Wang and J. Xiao,
+\href{https://arxiv.org/abs/2610.34562}{Correlation inequalities for volume polynomials},
+arXiv:2610.34562v1 (2026),
+\href{https://arxiv.org/pdf/2610.34562\#page=4}{Theorem 1.2},
+\href{https://arxiv.org/pdf/2610.34562\#page=29}{Examples 5.3--5.4}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,26 @@
+$ sh verify.sh
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Sextic.enumerates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.pivotsOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.twoPivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.negativePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.signatureTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.indecomposable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.closedTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sextic.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+support 84 Hessians 35 leading signs + - + -
+order 2 ordered splits, comparisons, minimum: 10 2860 486
+order 3 ordered splits, comparisons, minimum: 62 13640 4860
+order 4 ordered splits, comparisons, minimum: 224 36960 29160
+order 5 ordered splits, comparisons, minimum: 620 74400 116640
+order 6 ordered splits, comparisons, minimum: 1548 130032 291600
+terminal triples, comparisons, minimum: 10 4550 5870195712
+triangle L, R, gap/64: 98831449677796311808 95918446539937216000 45515674029048372
+unrestricted merge difference: -9658612
+All integer regressions passed.
+exit=0
