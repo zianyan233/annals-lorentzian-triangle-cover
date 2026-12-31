@@ -1,5 +1,7 @@
 # Disjoint partitions do not detect a triangle obstruction to volume
 
+[Zenodo archive](https://doi.org/10.5281/zenodo.25834845)
+
 **Independent preprint · 2026-12-29** · [Yuanhongde Wang](https://orcid.org/0009-0002-0915-1481) · [Paper (PDF)](paper/main.pdf) · [LaTeX](paper/main.tex)
 
 Another proof of the known affirmative answers to [Brändén–Huh, Question 4.9(1)–(4), pp. 873–874](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=53). An integer Lorentzian sextic in four variables lies outside the closure of the union of projective volume polynomials over all algebraically closed fields. The [authors’ cubic](https://arxiv.org/pdf/1902.03719v8#page=47) fails a bipartition and the [Huh–Michałek–Wang–Xiao quartic](https://arxiv.org/pdf/2610.34562#page=29) fails a three-block partition. Here a block contraction certificate proves all partitions of six labelled nonnegative directions coefficientwise; an overlapping two-cover from their Theorem 1.2 excludes the form. Openness and unbounded ratios on independent products are additional results. No assertion about all coalesced multiset tests, minimum degree or priority.
